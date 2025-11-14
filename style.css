@@ -1,0 +1,117 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Background */
+body {
+    background-image: linear-gradient(to right, #1e1e1e, #2c2c2c);
+    color: #fff;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fade + Slide */
+.fade {
+    opacity: 0;
+    animation: fadeIn 1.2s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid #444;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    transition: 0.6s;
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px white;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    margin: 25px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ffffff;
+    color: #000;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-top: 12px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #ffce00;
+    transform: scale(1.05);
+}
+
+/* Skills */
+.skills .skill-box {
+    display: inline-block;
+    margin: 20px 30px;
+    text-align: center;
+}
+
+.skills img {
+    width: 70px;
+    transition: 0.4s;
+}
+
+.skills img:hover {
+    transform: scale(1.2);
+    filter: brightness(1.3);
+}
+
+/* Project Card */
+.project-card {
+    width: 85%;
+    margin: auto;
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.6s;
+}
+
+.project-card img:hover {
+    transform: scale(1.04);
+}
